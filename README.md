@@ -31,3 +31,4 @@ ui
 ![alt text](https://github.com/AsepMangUcok/PERMIN-perpustakaan-mini/blob/main/Screenshot%202026-12-03%20232933.png?raw=true)
 
 OUTPUT
+![alt text](https://github.com/AsepMangUcok/PERMIN-perpustakaan-mini/blob/main/Screenshot%202026-12-03%20235802.png?raw=true)
