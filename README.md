@@ -19,4 +19,9 @@ Validasi & Navigasi: Jika buku yang dicari berdasarkan judul atau nomor tidak di
 Dokumentasi PPL:
 Use Case Diagram: Memuat minimal 10 use case yang melibatkan aktor penjaga perpustakaan dan peminjam, lengkap dengan relasi <<include>> dan <<extend>>.  
 Mockup UI (Figma): Terdiri dari minimal 5 rancangan layar utama yang konsisten dengan alur fitur pada program (Halaman Utama/Menu, Tambah Data, Ubah Data, Hapus Data, serta Peminjaman & Pengembalian).
+
+Use Case
 ![alt text](https://github.com/AsepMangUcok/PERMIN-perpustakaan-mini/blob/main/Screenshot%202026-11-27%20090256.png?raw=true)
+
+ui
+![alt text](?raw=true)
