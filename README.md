@@ -25,7 +25,7 @@ Use Case
 
 ui
 ![alt text](http://github.com/AsepMangUcok/PERMIN-perpustakaan-mini/blob/main/Screenshot%202026-12-03%20232810.png?raw=true)
-![alt text](https://github.com/AsepMangUcok/PERMIN-perpustakaan-mini/blob/main/Screenshot%202026-12-03%20232810.png?raw=true)
 ![alt text](https://github.com/AsepMangUcok/PERMIN-perpustakaan-mini/blob/main/Screenshot%202026-12-03%20232831.png?raw=true)
+![alt text](?raw=true)
 ![alt text](?raw=true)
 ![alt text](?raw=true)
